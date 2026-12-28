@@ -10,9 +10,9 @@
 
 [Быстрый старт](#быстрый-старт) · [Что нового](#что-нового) · [Все версии](https://github.com/BabichAndrei/Oryn-Releases/releases)
 
-<a href="screenshots/wallpapers.png"><img src="screenshots/wallpapers.png" width="47%" alt="Видеообои в тёмной теме — галерея Aurora и Dusk"></a>
+<a href="https://github.com/BabichAndrei/Oryn-Releases/blob/4feb252227c291a63f901323553d38ceefe206f7/screenshots/wallpapers.png"><img src="https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/4feb252227c291a63f901323553d38ceefe206f7/screenshots/wallpapers.png" width="47%" alt="Видеообои в тёмной теме — галерея Aurora и Dusk"></a>
 &nbsp;
-<a href="screenshots/widgets.png"><img src="screenshots/widgets.png" width="47%" alt="Выбор виджетов в светлой теме"></a>
+<a href="https://github.com/BabichAndrei/Oryn-Releases/blob/4feb252227c291a63f901323553d38ceefe206f7/screenshots/widgets.png"><img src="https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/4feb252227c291a63f901323553d38ceefe206f7/screenshots/widgets.png" width="47%" alt="Выбор виджетов в светлой теме"></a>
 
 *Видеообои и виджеты · Нажмите на снимок, чтобы увеличить*
 
@@ -42,7 +42,7 @@
 
 | Аудио | Микшер | Сеть |
 | :---: | :---: | :---: |
-| [![Выбор наушников при запуске игры](screenshots/audio.png)](screenshots/audio.png) | [![Громкость и выход для каждого приложения](screenshots/mixer.png)](screenshots/mixer.png) | [![Скорость, пинг и настройки DNS](screenshots/network.png)](screenshots/network.png) |
+| [![Выбор наушников при запуске игры](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/4feb252227c291a63f901323553d38ceefe206f7/screenshots/audio.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/4feb252227c291a63f901323553d38ceefe206f7/screenshots/audio.png) | [![Громкость и выход для каждого приложения](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/4feb252227c291a63f901323553d38ceefe206f7/screenshots/mixer.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/4feb252227c291a63f901323553d38ceefe206f7/screenshots/mixer.png) | [![Скорость, пинг и настройки DNS](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/4feb252227c291a63f901323553d38ceefe206f7/screenshots/network.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/4feb252227c291a63f901323553d38ceefe206f7/screenshots/network.png) |
 
 *На снимках показан интерфейс Oryn с демонстрационными данными.*
 
