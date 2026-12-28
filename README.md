@@ -32,7 +32,7 @@
 | :--- | :--- |
 | **Видеообои** | Соберите галерею из своих роликов, задайте интервал смены обоев и включите прозрачную панель задач. |
 | **Виджеты** | Следите за нагрузкой на процессор, видеокарту и память. «Волна» реагирует на звук, а «Управление ПК» позволяет выбрать кнопки для рабочего стола. |
-| **Аудио** | Переключайте системный выход по щелчку, горячей клавише или при запуске программы. |
+| **Аудио** | Переключайте системный выход по щелчку, горячей клавише или при запуске любой из выбранных программ. |
 | **Микшер** | Настройте громкость и устройство вывода отдельно для каждого приложения. Например, отправьте голосовой чат в наушники, а музыку на колонки. |
 | **Сеть** | Следите за скоростью и пингом, проверяйте адреса DNS и выбирайте программы, при запуске которых нужно сменить DNS. |
 
@@ -42,7 +42,7 @@
 
 | Аудио | Микшер | Сеть |
 | :---: | :---: | :---: |
-| [![Выбор наушников при запуске игры](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/4feb252227c291a63f901323553d38ceefe206f7/screenshots/audio.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/4feb252227c291a63f901323553d38ceefe206f7/screenshots/audio.png) | [![Громкость и выход для каждого приложения](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/4feb252227c291a63f901323553d38ceefe206f7/screenshots/mixer.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/4feb252227c291a63f901323553d38ceefe206f7/screenshots/mixer.png) | [![Скорость, пинг и настройки DNS](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/4feb252227c291a63f901323553d38ceefe206f7/screenshots/network.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/4feb252227c291a63f901323553d38ceefe206f7/screenshots/network.png) |
+| [![Выбор наушников при запуске игры](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/d469f225d6cc3eaa1dcae6cacebde4d74b89737a/screenshots/audio.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/d469f225d6cc3eaa1dcae6cacebde4d74b89737a/screenshots/audio.png) | [![Громкость и выход для каждого приложения](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/4feb252227c291a63f901323553d38ceefe206f7/screenshots/mixer.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/4feb252227c291a63f901323553d38ceefe206f7/screenshots/mixer.png) | [![Скорость, пинг и настройки DNS](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/d469f225d6cc3eaa1dcae6cacebde4d74b89737a/screenshots/network.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/d469f225d6cc3eaa1dcae6cacebde4d74b89737a/screenshots/network.png) |
 
 *На снимках показан интерфейс Oryn с демонстрационными данными.*
 
