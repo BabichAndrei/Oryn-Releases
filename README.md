@@ -26,23 +26,22 @@
 
 Нажмите на значок Oryn в трее, чтобы открыть компактную панель. Для полного окна щёлкните по значку правой кнопкой и выберите «Открыть в окне».
 
-## Пять вкладок Oryn
+## Четыре вкладки Oryn
 
 | Вкладка | Что можно сделать |
 | :--- | :--- |
 | **Видеообои** | Соберите галерею из своих роликов, задайте интервал смены обоев и включите прозрачную панель задач. |
 | **Виджеты** | Следите за нагрузкой на процессор, видеокарту и память. «Волна» реагирует на звук, а «Управление ПК» позволяет выбрать кнопки для рабочего стола. |
-| **Аудио** | Переключайте системный выход по щелчку, горячей клавише или при запуске любой из выбранных программ. |
-| **Микшер** | Настройте громкость и устройство вывода отдельно для каждого приложения. Например, отправьте голосовой чат в наушники, а музыку на колонки. |
+| **Аудио** | Переключайте наушники и колонки по щелчку, горячей клавише или при запуске программы. В микшере можно убавить звук браузера и направить голосовой чат в наушники. |
 | **Сеть** | Следите за скоростью и пингом, проверяйте адреса DNS и выбирайте программы, при запуске которых нужно сменить DNS. |
 
-> **Как работают правила.** В «Аудио» правило переключает системный выход. Если нужно изменить звук только одной программы, используйте «Микшер». Правило DNS меняет настройки всего сетевого подключения, включая другие открытые программы.
+> **Как работают правила.** В «Аудио» раскройте «Автопереключение» под устройствами, чтобы настроить смену системного выхода при подключении наушников или запуске программы. Для отдельной программы используйте микшер под устройствами. Правило DNS меняет настройки всего сетевого подключения, включая другие открытые программы.
 
 ### Звук и сеть
 
-| Аудио | Микшер | Сеть |
+| Автопереключение | Микшер приложений | Сеть |
 | :---: | :---: | :---: |
-| [![Выбор наушников при запуске игры](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/d469f225d6cc3eaa1dcae6cacebde4d74b89737a/screenshots/audio.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/d469f225d6cc3eaa1dcae6cacebde4d74b89737a/screenshots/audio.png) | [![Громкость и выход для каждого приложения](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/4feb252227c291a63f901323553d38ceefe206f7/screenshots/mixer.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/4feb252227c291a63f901323553d38ceefe206f7/screenshots/mixer.png) | [![Скорость, пинг и настройки DNS](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/d469f225d6cc3eaa1dcae6cacebde4d74b89737a/screenshots/network.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/d469f225d6cc3eaa1dcae6cacebde4d74b89737a/screenshots/network.png) |
+| [![Выбор наушников при запуске игры](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/main/screenshots/audio.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/main/screenshots/audio.png) | [![Громкость и выход для каждого приложения](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/main/screenshots/mixer.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/main/screenshots/mixer.png) | [![Скорость, пинг и настройки DNS](https://raw.githubusercontent.com/BabichAndrei/Oryn-Releases/main/screenshots/network.png)](https://github.com/BabichAndrei/Oryn-Releases/blob/main/screenshots/network.png) |
 
 *На снимках показан интерфейс Oryn с демонстрационными данными.*
 
